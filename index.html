@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Landing Section -->
+  <section id="landing" class="active" tabindex="0">
+    <div class="big-20">20</div>
+    <!-- SVG Cake -->
+    <svg class="birthday-svg" viewBox="0 0 140 115">
+      <g>
+        <ellipse cx="70" cy="100" rx="50" ry="12" fill="#fff6e3"/>
+        <rect x="33" y="45" width="74" height="55" rx="15" fill="#ffe4e1"/>
+        <rect x="33" y="75" width="74" height="25" rx="12" fill="#d72660" opacity="0.2"/>
+        <rect x="55" y="25" width="30" height="20" rx="8" fill="#d72660"/>
+        <rect x="65" y="8" width="10" height="18" rx="5" fill="#f9c5d1"/>
+        <circle cx="70" cy="6" r="4" fill="#fff6e3"/>
+      </g>
+    </svg>
+    <div class="landing-text">
+      <h1>Happy 20th Birthday, Bestie! 🎉</h1>
+      <p>“Cheers to 20 years of laughter, memories, and friendship — and this is just the beginning.”</p>
+      <button class="start-btn" onclick="startExperience()">Start Experience</button>
+    </div>
+  </section>
+
+  <!-- Message Section -->
+  <section id="message" class="hidden" tabindex="0">
+    <h2>Dear Taniya,</h2>
+    <p>
+      HAPPY 20th, Meri Senorita!💛<br><br>
+      Okay so kuthun start karu mahit nhi... but thik ahe apn ya pasun start karuyt wish you many many happy returns of the day!!<br>
+      Tujh ha varsh yenare sarve varsh ekdam jhakasss javo just like you. Tu nemhi healthy, happy ani amchich rah.. Tu eham mast ani best doctor hosil ashi deva kade prathna ...ani khup enjoy kar Russia madhe ani sothachi kalgi sudha ghe amchyshi contact madhe pn rah visru nko amhla tikde gelyvr.<br>
+  Apn ekach school madhe hote pn tevha jevda bond banl nhi tya evji college madhe he jhal and I'm so sooo so glad ki apn bolo ani evda changl ghulo sudha.. Tujhya shobatch morning walk, tevha apli gapshap...kiti bhari vat mahit aahe.. Ho chalty na doghe kadhi kadi miss karycho pn zop mahtvachi hoti atleast ti tri karycho!!<br>
+      Ash bolyla tr khupch aahe ...pn ek bolte, I'M LUCKY TO HAVE YOU BY MY SIDE!!<br>
+      So once again HAPPYYYYYYY BIRTHDAYYYYYY JANU!!<br>
+      LOVE YOU ALWAYS!!!<br>
+    </p>
+    <button class="nav-btn" onclick="gotoSection(0)">⬅ Back</button>
+    <button class="nav-btn" onclick="gotoSection(2)">Next ➡</button>
+  </section>
+
+  <!-- Puzzle Section -->
+  <section id="puzzle" class="hidden" tabindex="0">
+    <h2>Bollywood Puzzle Game 🎬<br>Guess the Lead Actor/Actress:</h2>
+    <div class="puzzle-word" id="puzzleWord">
+      _ _ _ _ _ _ _ _
+    </div>
+    <input type="text" id="puzzleInput" maxlength="20" placeholder="Type your guess..." aria-label="Type your guess for the puzzle">
+    <div class="puzzle-feedback" id="puzzleFeedback"></div>
+    <button class="nav-btn" onclick="gotoSection(1)">⬅ Back</button>
+    <button class="nav-btn" onclick="checkPuzzle()">Check</button>
+    <button class="nav-btn" onclick="gotoSection(3)">Next ➡</button>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="hidden" tabindex="0">
+    <h2>Memory Lane 📸</h2>
+    <div style="margin-bottom:1.2rem;">
+      <button class="gallery-nav-btn" onclick="galleryNav(-1)">&#8592;</button>
+      <button class="gallery-nav-btn" onclick="galleryNav(1)">&#8594;</button>
+    </div>
+    <div class="gallery-photos" id="galleryPhotos">
+      <!-- Add your own photos -->
+      <div class="gallery-photo" tabindex="0">
+        <img src="E:\Sanika\birthday\taniya\img1.jpg" alt="Besties smiling together">
+      </div>
+      <div class="gallery-photo" tabindex="0">
+        <img src="E:\Sanika\birthday\taniya\img2.jpg">
+      </div>
+      <div class="gallery-photo" tabindex="0">
+        <img src="E:\Sanika\birthday\taniya\img3.jpg" alt="Birthday celebration">
+      </div>
+    <button class="nav-btn" onclick="gotoSection(2)">⬅ Back</button>
+    <button class="nav-btn" onclick="gotoSection(4)">Next ➡</button>
+  </section>
+
+  <!-- Final Section -->
+  <section id="final" class="hidden" tabindex="0">
+    <h2>Hope You Enjoyed Your Surprise! 🎂</h2>
+    <p>Wishing you a year filled with love, laughter, and endless adventures. Happy 20th Birthday, Taniya!</p>
+    <button class="nav-btn" onclick="replayExperience()">Replay Experience 🔄</button>
+    <div class="secret-message" id="secretMessage">
+      🎁 Secret Message: You are truly irreplaceable, and this website will always be here whenever you need a smile! 💖
+    </div>
+  </section>
+
+  <!-- Link JS -->
+  <script src="script.js"></script>
+</body>
+</html>
